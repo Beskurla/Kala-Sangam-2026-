@@ -83,6 +83,24 @@
     );
   }
 
+  /* ---------------- Logo (set in config.js > logo) ---------------- */
+
+  // Renders nothing at all if no logo is set or the file is missing.
+  function Logo(props) {
+    var L = C.logo || {};
+    var failed = useState(false);
+    if (!L.image || failed[0] || L[props.flag] === false) return null;
+    return h("img", {
+      src: L.image,
+      alt: L.alt || "School logo",
+      className: "site-logo " + (props.className || ""),
+      draggable: false,
+      onError: function () {
+        failed[1](true);
+      },
+    });
+  }
+
   /* ---------------- Cover ("Tap to open") ---------------- */
 
   function Cover(props) {
@@ -94,6 +112,7 @@
       h(
         "div",
         { className: "cover-frame" },
+        h(Logo, { flag: "showOnCover", className: "logo-cover" }),
         h("p", { className: "cover-small" }, c.presentedBy),
         h("h2", { className: "cover-school" }, c.school),
         h("div", { className: "ornament" }, h("span", null, "✦")),
@@ -117,6 +136,7 @@
       h(
         "div",
         { className: "hero-content" },
+        h(Logo, { flag: "showInHero", className: "logo-hero" }),
         h("p", { className: "eyebrow light" }, c.eyebrow),
         h("h1", { className: "hero-title" }, c.title),
         h("div", { className: "ornament light" }, h("span", null, "✦"))
@@ -540,6 +560,40 @@
     );
   }
 
+  // Short "Competitions" section with 2 photos + button to competitions.html
+  function CompetitionTeaser() {
+    var t = (C.competitions && C.competitions.teaser) || null;
+    if (!t) return null;
+    var photos = normalize(t.photos).slice(0, 2);
+    return h(
+      "section",
+      { className: "section sand", id: "competitions" },
+      h(
+        "div",
+        { className: "container center" },
+        h(Reveal, null,
+          h("p", { className: "eyebrow" }, t.eyebrow),
+          h("h2", { className: "headline" }, t.title),
+          h("div", { className: "ornament" }, h("span", null, "✦")),
+          t.description ? h("p", { className: "lead narrow-text" }, t.description) : null
+        ),
+        h(
+          Reveal,
+          { className: "teaser-photos" },
+          photos.map(function (p, i) {
+            return h(
+              "figure",
+              { className: "teaser-photo", key: i },
+              h(Img, { src: p.src, alt: p.caption || "Competition photo " + (i + 1), label: "Competition photo " + (i + 1) }),
+              p.caption ? h("figcaption", null, p.caption) : null
+            );
+          })
+        ),
+        h(Reveal, null, h("a", { className: "maps-btn dark-btn", href: "competitions.html" }, t.buttonText || "View all competitions"))
+      )
+    );
+  }
+
   function Venue() {
     var v = C.venue || {};
     return h(
@@ -606,8 +660,9 @@
         h(Invitation),
         h(Highlights),
         h(TalentShow2025),
+        h(CompetitionTeaser),
         h(Venue),
-        h("footer", { className: "footer" }, C.footer)
+        h("footer", { className: "footer" }, h(Logo, { flag: "showInFooter", className: "logo-footer" }), h("div", null, C.footer))
       )
     );
   }

@@ -1,80 +1,77 @@
-/* ==========================================================================
-   config.js  —  EDIT THIS FILE to change text, dates and PHOTOS.
-   You never need to touch app.js or styles.css for normal changes.
 
-   HOW TO ADD PHOTOS
-   1. Copy your photos into the "images" folder next to index.html
-      (create the folder if it doesn't exist).
-   2. Write the file path below, e.g.  "images/school.jpg"
-   3. Any photo that is missing or has a wrong path shows a neat
-      placeholder box, so the page never looks broken.
-   ========================================================================== */
 
 window.SITE_CONFIG = {
-  /* ---------- Browser tab title ---------- */
+
   pageTitle: "Karthika High School – Talent Show 2026 | Invitation",
 
-  /* ---------- Optional background music ----------
-     Put an mp3 in the same folder and write its name, e.g. "song.mp3".
-     Leave as "" for no music. It starts when the guest taps "Tap to open". */
-  music: "",
+  /* ---------- LOGO (edit here) ----------
+     Put your logo in the images folder and write its path.
+     If the file is missing, no logo is shown (nothing breaks).
+     Shown on: the cover screen, the top of the hero, the competitions page, the footer. */
+  logo: {
+    image: "images/logo.png",
+    alt: "Karthika High School logo",
+    showOnCover: true,
+    showInHero: true,
+    showOnCompetitionsPage: true,
+    showInFooter: true,
+  },
 
-  /* ---------- Cover screen ("Tap to open") ---------- */
+
+  
+
+
   cover: {
     presentedBy: "Presented by",
     school: "Karthika High School",
-    title: "Talent Show 2026",
+    title: "Kala Sangam 2026",
     city: "Kurla · Mumbai",
     invitedText: "You are invited",
     buttonText: "Tap to open",
   },
 
-  /* ---------- Hero (first screen after opening) ---------- */
+  
   hero: {
-    image: "images/KHS/khs.jpg", // big background photo (optional)
-    eyebrow: "Karthika High School",
-    title: "Talent Show 2026",
+    image: "images/KHS/kalasangam.png", // big background photo (optional)
+      eyebrow: "Bharat Education Society's Karthika High School & Junior Collage presents",
+    title: "Kala Sangam 2026",
     scrollText: "Scroll down",
   },
 
-  /* ---------- Invitation text (shown ABOVE the scratch card) ---------- */
+
   invitation: {
     eyebrow: "You are cordially invited",
-    headline: "You are cordially invited to the Karthika High School's Talent Show 2026",
+    headline: "You are cordially invited to the Karthika High School's Kala Sangam 2026",
     about:
       "This year's Talent Show is a spirited school-wide competition where students take the stage to show their skills, creativity and confidence in front of a panel of judges and a cheering audience. Every participant will compete for top honours, and every performer will be celebrated for their courage, effort and hard work. Come, be part of an unforgettable celebration of young talent.",
     image: "images/KHS/khs.png", // photo of the school building (optional)
     imageAlt: "Karthika High School building",
   },
 
-  /* ---------- Scratch card ---------- */
   scratch: {
     title: "Scratch to reveal the dates",
     dates: "21 · 22 · 23",
     monthYear: "October 2026",
-    timeNote: "", // e.g. "From 11 AM onwards" (leave "" to hide)
+    timeNote: "", 
     hint: "Rub across the gold with your finger",
   },
 
-  /* ---------- Countdown ----------
-     Date/time is in India Standard Time (+05:30). */
   countdown: {
     title: "Countdown to the Talent Show",
     target: "2026-10-21T09:00:00+05:30",
-    endedText: "The Talent Show has begun — see you there!",
+    endedText: "The Kala Sangam has begun — see you there!",
   },
 
-  /* ---------- Three highlight tiles ---------- */
+ 
   highlights: [
     { icon: "★", text: "Young Talent" },
     { icon: "⚖", text: "Expert Judging" },
     { icon: "♥", text: "Cheering Crowd" },
   ],
 
-  /* ---------- Closing quote ---------- */
   quote: "We cordially invite all students, parents and teachers to attend and cheer on our performers.",
 
-  /* ---------- KHS Talent Show 2025 section ---------- */
+
   talentShow2025: {
     title: "KHS Talent Show 2025",
     subtitle: "A look back at last year's unforgettable stage",
@@ -93,19 +90,110 @@ window.SITE_CONFIG = {
       { src: "images/2025/image_4.png", caption: "" },
     ],
 
-    /* PHOTO GALLERY — a grid of more photos (tap a photo to enlarge). */
+   
     galleryTitle: "More moments",
     gallery: [
-      "images/Certificates/image_1.jpeg",
+         "images/Certificates/image_1.jpeg",
       "images/Certificates/image_2.jpeg",
       "images/Certificates/image_3.jpeg",
       "images/Certificates/image_4.jpeg",
-      "images/Certificates/image_5.png"
+      "images/Certificates/image_5.png",
  
     ],
   },
 
-  /* ---------- Venue ---------- */
+  /* ---------- COMPETITIONS ----------
+     Used by the "Competitions" section on the main page (teaser, 2 photos)
+     and by the full page competitions.html.
+     To add an event: copy one { name, category, ... } line inside a day.
+     category must match an "id" in categories below.
+     std (optional) shows a small "Std ..." tag; note (optional) shows a line of detail. */
+  competitions: {
+    /* Teaser section on the main page */
+    teaser: {
+      eyebrow: "Show your talent",
+      title: "Competitions",
+      description:
+        "From art and craft to stage performances and coding, there is something for every student. Explore every event, date and standard.",
+      photos: [
+        { src: "images/KHS/567th.jpeg", caption: "" },
+        { src: "images/KHS/8910th.jpeg", caption: "" },
+      ],
+      buttonText: "View all competitions",
+    },
+
+    /* Full competitions page */
+    page: {
+      title: "Competitions",
+      eyebrow: "Karthika High School · Kala Sangam 2026",
+      intro:
+        "Three days of creativity, skill and performance. Pick a day to see its events, or filter by type.",
+      backText: "← Back to invitation",
+      allLabel: "All",
+      eventsWord: "events",
+      footerNote: "Karthika High School Talent Show 2026",
+    },
+
+    /* Event types (used for the filter chips and card colours) */
+    categories: [
+      { id: "art", label: "Art & Craft", icon: "🎨" },
+      { id: "style", label: "Style & Beauty", icon: "💅" },
+      { id: "stage", label: "Stage & Fun", icon: "🎭" },
+      { id: "tech", label: "Tech & Brain", icon: "💻" },
+    ],
+
+    /* The days */
+    days: [
+      {
+        id: "day1",
+        date: "21st December",
+        standards: "Std 5th, 6th & 7th",
+        events: [
+          { name: "Clay Modeling", category: "art" },
+          { name: "Best out of Waste", category: "art" },
+          { name: "Toran", category: "art" },
+          { name: "Button Art", category: "art" },
+          { name: "Fun with Numbers", category: "tech" },
+          { name: "Diya / Pot Painting", category: "art" },
+          { name: "Flower Arrangement", category: "art", note: "Natural / Artificial" },
+          { name: "Fancy Dress", category: "stage" },
+          { name: "Mehendi", category: "style" },
+          { name: "Rangoli", category: "art", note: "Theme: Save Earth" },
+          { name: "Excel Champs", category: "tech", std: "Std 5th & 6th" },
+          { name: "Code-a-Thon (Python)", category: "tech", std: "Std 7th" },
+        ],
+      },
+      {
+        id: "day2",
+        date: "22nd December",
+        standards: "Std 8th, 9th & 10th",
+        events: [
+          { name: "Mehendi", category: "style" },
+          { name: "Velvet Wire Art", category: "art" },
+          { name: "T-Shirt Painting", category: "art" },
+          { name: "Best out of Waste", category: "art" },
+          { name: "Magic Tricks", category: "stage" },
+          { name: "Cake Decoration", category: "art" },
+          { name: "Embroidery on Cotton Cloth", category: "art" },
+          { name: "Hair Style / Nail Art", category: "style" },
+          { name: "Fancy Dress", category: "stage" },
+          { name: "Rangoli", category: "art", note: "Theme: Global Warming" },
+          { name: "Code-a-Thon", category: "tech", std: "Std 8th" },
+          { name: "Web Design Wizards", category: "tech", std: "Std 9th & 10th", note: "HTML & CSS" },
+        ],
+      },
+      {
+        id: "day3",
+        date: "23rd December",
+        standards: "",
+        events: [
+          { name: "Dance Performance", category: "stage", note: "Solo Dance" },
+          { name: "Instrumental Music", category: "stage" },
+        ],
+      },
+    ],
+  },
+
   venue: {
     title: "Venue & Directions",
     name: "Karthika High School",
@@ -119,6 +207,6 @@ window.SITE_CONFIG = {
     mapsButtonText: "View on Google Maps",
   },
 
-  /* ---------- Footer ---------- */
-  footer: "Karthika High School Talent Show 2026 · Website Created by KHS IT Department ",
+
+  footer: "Karthika High School Talent Show 2026 · Website Created by KHS IT Department and Swaraj Nerlekar ",
 };
