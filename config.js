@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
 
   cover: {
     presentedBy: "Presented by",
-    school: "Karthika High School & JR. Collage",
+    school: "Karthika High School & JR. College",
     title: "Kala Sangam 2026",
     city: "Kurla · Mumbai",
     invitedText: "You are invited",
@@ -33,7 +33,7 @@ window.SITE_CONFIG = {
   
   hero: {
     image: "images/KHS/kalasangam.png", // big background photo (optional)
-    eyebrow: "Bharat Education Society's\nKarthika High School & Junior Collage presents",
+    eyebrow: "Bharat Education Society's\nKarthika High School & Junior College presents",
     title: "Kala Sangam 2026",
     scrollText: "Scroll down",
   },
@@ -41,7 +41,7 @@ window.SITE_CONFIG = {
 
   invitation: {
     eyebrow: "You are cordially invited",
-    headline: "You are cordially invited to the Karthika High School & Jr.Collage's  Kala Sangam 2026",
+    headline: "You are cordially invited to the Karthika High School & Jr.College's  Kala Sangam 2026",
     about:
       "This year's Talent Show is a spirited school-wide competition where students take the stage to show their skills, creativity and confidence in front of a panel of judges and a cheering audience. Every participant will compete for top honours, and every performer will be celebrated for their courage, effort and hard work. Come, be part of an unforgettable celebration of young talent.",
     image: "images/KHS/khs.jpeg", // photo of the school building (optional)
@@ -197,7 +197,7 @@ window.SITE_CONFIG = {
 
   venue: {
     title: "Venue & Directions",
-    name: "Karthika High School & JR.Collage",
+    name: "Karthika High School & JR.College",
     addressLines: [
       "7, New Hall Road, Friends Colony,",
       "Christian Gaon, Kurla West, Kurla,",
@@ -209,5 +209,5 @@ window.SITE_CONFIG = {
   },
 
 
-  footer: "Karthika High School & JR.Collage  Talent Show 2026 · Website Created by H.O.D KHS IT Department and Swaraj Nerlekar (8th C) ",
+  footer: "Karthika High School & Jr.College  Talent Show 2026 · Website Created by H.O.D KHS IT Department and Swaraj Nerlekar (8th C) ",
 };
