@@ -42,14 +42,14 @@ window.SITE_CONFIG = {
   scratch: {
     title: "Scratch to reveal the dates",
     dates: "21 · 22 · 23",
-    monthYear: "October 2026",
+    monthYear: "December 2026",
     timeNote: "",
     hint: "Rub across the gold with your finger",
   },
 
   countdown: {
     title: "Countdown to the Talent Show",
-    target: "2026-10-21T09:00:00+05:30",
+    target: "2026-12-21T09:00:00+05:30",
     endedText: "The Kala Sangam has begun — see you there!",
   },
 
