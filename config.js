@@ -48,7 +48,7 @@ window.SITE_CONFIG = {
   },
 
   countdown: {
-    title: "Countdown to the Talent Show",
+    title: "Countdown to the Kala Sangam",
     target: "2026-12-21T09:00:00+05:30",
     endedText: "The Kala Sangam has begun — see you there!",
   },
