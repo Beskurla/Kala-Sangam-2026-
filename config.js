@@ -1,13 +1,9 @@
 
-
 window.SITE_CONFIG = {
 
   pageTitle: "Karthika High School – Talent Show 2026 | Invitation",
 
-  /* ---------- LOGO (edit here) ----------
-     Put your logo in the images folder and write its path.
-     If the file is missing, no logo is shown (nothing breaks).
-     Shown on: the cover screen, the top of the hero, the competitions page, the footer. */
+  /* ---------- LOGO ---------- */
   logo: {
     image: "images/KHS/LOGO",
     alt: "Karthika High School logo",
@@ -16,10 +12,6 @@ window.SITE_CONFIG = {
     showOnCompetitionsPage: true,
     showInFooter: true,
   },
-
-
-  
-
 
   cover: {
     presentedBy: "Presented by",
@@ -30,22 +22,20 @@ window.SITE_CONFIG = {
     buttonText: "Tap to open",
   },
 
-  
   hero: {
-    image: "images/KHS/kalasangam.png", // big background photo (optional)
+    image: "images/KHS/kalasangam.png",
     eyebrow: "Bharat Education Society's\nKarthika High School & Junior College presents",
     title: "Kala Sangam 2026",
     scrollText: "Scroll down",
   },
 
-
   invitation: {
     eyebrow: "You are cordially invited",
-    headline: "You are cordially invited to the Karthika High School & Jr.College's  Kala Sangam 2026",
+    headline: "You are cordially invited to the Karthika High School & Jr. College's  Kala Sangam 2026",
     about:
       "This year's Talent Show is a spirited school-wide competition where students take the stage to show their skills, creativity and confidence in front of a panel of judges and a cheering audience. Every participant will compete for top honours, and every performer will be celebrated for their courage, effort and hard work. Come, be part of an unforgettable celebration of young talent.",
-    image: "images/KHS/khs.jpeg", // photo of the school building (optional)
-    imageAlt: "khs invitition	",
+    image: "images/KHS/khs.jpeg",
+    imageAlt: "khs invitition",
     orientation: "portrait",
   },
 
@@ -53,7 +43,7 @@ window.SITE_CONFIG = {
     title: "Scratch to reveal the dates",
     dates: "21 · 22 · 23",
     monthYear: "October 2026",
-    timeNote: "", 
+    timeNote: "",
     hint: "Rub across the gold with your finger",
   },
 
@@ -63,7 +53,6 @@ window.SITE_CONFIG = {
     endedText: "The Kala Sangam has begun — see you there!",
   },
 
- 
   highlights: [
     { icon: "★", text: "Young Talent" },
     { icon: "⚖", text: "Expert Judging" },
@@ -72,18 +61,14 @@ window.SITE_CONFIG = {
 
   quote: "We cordially invite all students, parents and teachers to attend and cheer on our performers.",
 
-
   talentShow2025: {
     title: "KHS Talent Show 2025",
     subtitle: "A look back at last year's unforgettable stage",
     description:
       "Last year's Talent Show filled our hall with energy, applause and proud smiles. Here are some of the moments we will always remember.",
 
-    /* IMAGE CAROUSEL — your special / favourite photos.
-       Add as many as you like. Each item is either a path string
-       or an object with a caption:  { src: "images/ts2025/a.jpg", caption: "Opening act" } */
     carouselTitle: "Highlights",
-    carouselAutoplayMs: 4000, // set 0 to turn auto-slide off
+    carouselAutoplayMs: 4000,
     carousel: [
       { src: "images/2025/image_1.png", caption: "" },
       { src: "images/2025/image_2.png", caption: "" },
@@ -91,26 +76,18 @@ window.SITE_CONFIG = {
       { src: "images/2025/image_4.png", caption: "" },
     ],
 
-   
     galleryTitle: "More moments",
     gallery: [
-         "images/Certificates/image_1.jpeg",
+      "images/Certificates/image_1.jpeg",
       "images/Certificates/image_2.jpeg",
       "images/Certificates/image_3.jpeg",
       "images/Certificates/image_4.jpeg",
       "images/Certificates/image_5.png",
- 
     ],
   },
 
-  /* ---------- COMPETITIONS ----------
-     Used by the "Competitions" section on the main page (teaser, 2 photos)
-     and by the full page competitions.html.
-     To add an event: copy one { name, category, ... } line inside a day.
-     category must match an "id" in categories below.
-     std (optional) shows a small "Std ..." tag; note (optional) shows a line of detail. */
+  /* ---------- COMPETITIONS ---------- */
   competitions: {
-    /* Teaser section on the main page */
     teaser: {
       eyebrow: "Show your talent",
       title: "Competitions",
@@ -123,7 +100,6 @@ window.SITE_CONFIG = {
       buttonText: "View all competitions",
     },
 
-    /* Full competitions page */
     page: {
       title: "Competitions",
       eyebrow: "Karthika High School · Kala Sangam 2026",
@@ -135,7 +111,6 @@ window.SITE_CONFIG = {
       footerNote: "Karthika High School Talent Show 2026",
     },
 
-    /* Event types (used for the filter chips and card colours) */
     categories: [
       { id: "art", label: "Art & Craft", icon: "🎨" },
       { id: "style", label: "Style & Beauty", icon: "💅" },
@@ -143,7 +118,6 @@ window.SITE_CONFIG = {
       { id: "tech", label: "Tech & Brain", icon: "💻" },
     ],
 
-    /* The days */
     days: [
       {
         id: "day1",
@@ -164,6 +138,7 @@ window.SITE_CONFIG = {
           { name: "Code-a-Thon (Python)", category: "tech", std: "Std 7th" },
         ],
       },
+
       {
         id: "day2",
         date: "22nd December",
@@ -183,6 +158,7 @@ window.SITE_CONFIG = {
           { name: "Web Design Wizards", category: "tech", std: "Std 9th & 10th", note: "HTML & CSS" },
         ],
       },
+
       {
         id: "day3",
         date: "23rd December",
@@ -197,7 +173,7 @@ window.SITE_CONFIG = {
 
   venue: {
     title: "Venue & Directions",
-    name: "Karthika High School & JR.College",
+    name: "Karthika High School & JR. College",
     addressLines: [
       "7, New Hall Road, Friends Colony,",
       "Christian Gaon, Kurla West, Kurla,",
@@ -208,6 +184,5 @@ window.SITE_CONFIG = {
     mapsButtonText: "View on Google Maps",
   },
 
-
-  footer: "Karthika High School & Jr.College  Talent Show 2026 · Website Created by H.O.D KHS IT Department and Swaraj Nerlekar (8th C) ",
+  footer: "Karthika High School & JR. College Talent Show 2026 · Website Created by H.O.D KHS IT Department and Swaraj Nerlekar (8th C)",
 };
